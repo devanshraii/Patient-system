@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot (421)" src="https://github.com/user-attachments/assets/5aa8a05d-a579-4082-b0cc-307c7d31310d" />
 # Patient Document Portal
 
 A modern full-stack web application allowing users to upload, view, download, and delete PDF medical documents. This project demonstrates a clean design, a production-style backend API, and a beautiful responsive frontend UI.
